@@ -44,6 +44,4 @@ class PedidoTest {
         pedido.adicionarItem(produto2, 2);
         assertEquals(BigDecimal.valueOf(60), pedido.calcularTotal());
     }
-
-
 }
